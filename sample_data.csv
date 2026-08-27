@@ -1,0 +1,13 @@
+region,quarter,sales,growth 
+North,Q1,50000,5 
+North,Q2,52000,4 
+North,Q3,55000,6 
+South,Q1,60000,3 
+South,Q2,61000,2 
+South,Q3,70000,15 
+East,Q1,45000,2 
+East,Q2,46000,2 
+East,Q3,48000,4 
+West,Q1,75000,8 
+West,Q2,78000,4 
+West,Q3,76000,-3 
